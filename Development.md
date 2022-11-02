@@ -33,5 +33,5 @@ De app staat online in Github. Voor de app is er Github pages aan gezet. Als cod
 # Testen
 Ik ben bij wat mensen langs gegaan om feedback te vragen. De feedback heb ik genoteerd in de wiki met de naam feedback. Ik heb er issues van gemaakt en/of opgelost.
 
-* [Lighthouse test](https://github.com/luukbrauckmann/all-human-accessible-website/wiki/Handmatige-test)
+* [Lighthouse test](https://github.com/luukbrauckmann/all-human-accessible-website/wiki/Lighthouse-test)
 * [Handmatige test](https://github.com/luukbrauckmann/all-human-accessible-website/wiki/Handmatige-test)
