@@ -4,3 +4,4 @@
 * Logo tekst is te kort.
 * Aantal smart zones wordt onduidelijk uitgelegd.
 * Je kunt niet switchen tussen de secties.
+# Screen Reader test
